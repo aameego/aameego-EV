@@ -1,16 +1,48 @@
-# React + Vite
+# aameego EV
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Marketing website for **aameego**, the electric fleet management brand of Kar Pragati Technologies Private Limited. Built with React, Vite and Tailwind CSS v4.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Fleet solutions tabs (rentals, battery swapping, rider support)
+- Fleet technology role tabs (Rider, Supervisor, Fleet admin)
+- Case study carousel with dedicated detail pages
+- Contact / enquiry page with accessible topic picker and email-draft flow
+- Legal notices in an accessible modal dialog
+- Responsive layout, reduced-motion support and scroll reveal animations
+- Legacy `/fleet` and `/case-studies` routes redirect to the relevant home sections
 
-## React Compiler
+## Getting started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+## Scripts
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm run dev      # start the development server
+npm run build    # production build
+npm run preview  # preview the production build
+npm run lint     # run ESLint
+```
+
+## Structure
+
+```
+src/
+  components/
+    case-studies/   case study detail layout
+    contact/        contact page, enquiry form, topic picker
+    layout/         header, footer, legal dialog, scroll progress
+    sections/       home page sections
+    ui/             shared primitives (Icon, Picture, Label, OfficeAddress)
+  data/             site copy and legal notices
+  hooks/            client-side router and scroll reveal
+  lib/              navigation, style recipes and helpers
+  App.jsx           route composition
+  index.css         Tailwind theme, base styles and keyframes
+```
+
+All routes are handled client-side: `/`, `/#solutions`, `/#platform`, `/#case-studies`, `/contact`, and `/case-studies/:id`.

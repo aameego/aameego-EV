@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460">
+  <defs>
+    <linearGradient id="stage" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#112342"/><stop offset="1" stop-color="#213c74"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0h32" fill="none" stroke="#a4c2f4" stroke-opacity=".16"/></pattern>
+  </defs>
+  <path fill="url(#stage)" d="M0 0h720v460H0z"/>
+  <path fill="url(#grid)" d="M0 0h720v460H0z"/>
+  <circle cx="208" cy="235" r="165" fill="none" stroke="#a4c2f4" stroke-opacity=".24"/>
+  <circle cx="208" cy="235" r="192" fill="none" stroke="#a4c2f4" stroke-opacity=".14"/>
+  <g font-family="system-ui, sans-serif">
+    <rect x="95" y="28" width="224" height="404" rx="31" fill="#071624" stroke="#a4b9e5" stroke-width="2"/>
+    <rect x="105" y="38" width="204" height="384" rx="23" fill="#f7f9fc"/>
+    <rect x="183" y="48" width="48" height="6" rx="3" fill="#11253c"/>
+    <text x="123" y="82" fill="#274eaa" font-size="12" font-weight="700">aameego SUPERVISOR</text>
+    <text x="123" y="110" fill="#11253c" font-size="20" font-weight="700">Team overview</text>
+    <rect x="122" y="127" width="170" height="74" rx="12" fill="#274eaa"/>
+    <text x="135" y="151" fill="#fff" font-size="13">Hub team</text>
+    <text x="135" y="176" fill="#fff" font-size="19" font-weight="700">Morning shift</text>
+    <g fill="#fff" stroke="#d9e4ee"><rect x="122" y="213" width="170" height="85" rx="9"/><rect x="122" y="310" width="170" height="91" rx="9"/></g>
+    <text x="135" y="235" fill="#11253c" font-size="13" font-weight="700">Field performance</text>
+    <text x="135" y="253" fill="#42566b" font-size="12">Shift activity</text>
+    <path d="M136 280l22-8 18 3 24-13 18 3 19-11 26 2" fill="none" stroke="#216852" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="135" y="332" fill="#11253c" font-size="13" font-weight="700">Open tasks</text>
+    <g font-size="12" fill="#42566b"><text x="153" y="356">Vehicle handover</text><text x="153" y="381">Review shift activity</text></g>
+    <g fill="none" stroke="#274eaa" stroke-width="1.4"><rect x="135" y="346" width="10" height="10" rx="2"/><rect x="135" y="371" width="10" height="10" rx="2"/></g>
+    <rect x="368" y="102" width="124" height="28" rx="14" fill="#b2eadd"/>
+    <text x="385" y="121" fill="#11253c" font-size="12" font-weight="700" letter-spacing="1">APP PREVIEW</text>
+    <text x="368" y="179" fill="#fff" font-size="33" font-weight="700">Supervisor app</text>
+    <g fill="none" stroke="#a4c2f4" stroke-width="1.5"><path d="M318 168h27v68h23m-50 24h27v40h23m-50 50h27v14h23"/><circle cx="371" cy="236" r="3"/><circle cx="371" cy="300" r="3"/><circle cx="371" cy="364" r="3"/></g>
+    <g fill="#eaf2f8" font-size="17" font-weight="600"><text x="387" y="242">Team visibility</text><text x="387" y="306">Performance tracking</text><text x="387" y="370">Task management</text></g>
+  </g>
+</svg>
