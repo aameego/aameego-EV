@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460">
+  <defs>
+    <linearGradient id="stage" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0e203b"/><stop offset="1" stop-color="#164842"/></linearGradient>
+    <linearGradient id="vehicle"><stop stop-color="#274eaa"/><stop offset="1" stop-color="#216852"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0h32" fill="none" stroke="#b2eadd" stroke-opacity=".14"/></pattern>
+  </defs>
+  <path fill="url(#stage)" d="M0 0h720v460H0z"/>
+  <path fill="url(#grid)" d="M0 0h720v460H0z"/>
+  <circle cx="208" cy="235" r="165" fill="none" stroke="#8bddc4" stroke-opacity=".23"/>
+  <circle cx="208" cy="235" r="192" fill="none" stroke="#8bddc4" stroke-opacity=".14"/>
+  <g font-family="system-ui, sans-serif">
+    <rect x="95" y="28" width="224" height="404" rx="31" fill="#071624" stroke="#89b6bd" stroke-width="2"/>
+    <rect x="105" y="38" width="204" height="384" rx="23" fill="#f7f9fc"/>
+    <rect x="183" y="48" width="48" height="6" rx="3" fill="#11253c"/>
+    <text x="123" y="82" fill="#216852" font-size="13" font-weight="700">aameego RIDER</text>
+    <text x="123" y="110" fill="#11253c" font-size="20" font-weight="700">My rental</text>
+    <rect x="122" y="127" width="170" height="96" rx="12" fill="url(#vehicle)"/>
+    <g fill="none" stroke="#b2eadd" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="248" cy="171" r="7"/><circle cx="277" cy="171" r="7"/><path d="m248 171 9-14h10l10 14m-29 0h16l7-21h6m-22 7h-6"/>
+    </g>
+    <text x="134" y="155" fill="#fff" font-size="13">Assigned vehicle</text>
+    <text x="134" y="196" fill="#fff" font-size="21" font-weight="700">EV-014</text>
+    <rect x="122" y="235" width="170" height="49" rx="9" fill="#e8f3ef"/>
+    <text x="135" y="256" fill="#11253c" font-size="13" font-weight="700">Rental period</text>
+    <text x="135" y="273" fill="#216852" font-size="12">Current rental</text>
+    <g fill="#fff" stroke="#d9e4ee"><rect x="122" y="294" width="170" height="32" rx="7"/><rect x="122" y="332" width="170" height="32" rx="7"/><rect x="122" y="370" width="170" height="32" rx="7"/></g>
+    <g fill="#11253c" font-size="12" font-weight="600"><text x="135" y="315">Payments &amp; billing</text><text x="135" y="353">Documents</text><text x="135" y="391">Support requests</text></g>
+    <g fill="none" stroke="#274eaa" stroke-width="1.6" stroke-linecap="round"><path d="m275 307 4 4-4 4m0 30 4 4-4 4m0 30 4 4-4 4"/></g>
+    <rect x="368" y="102" width="124" height="28" rx="14" fill="#b2eadd"/>
+    <text x="385" y="121" fill="#11253c" font-size="12" font-weight="700" letter-spacing="1">APP PREVIEW</text>
+    <text x="368" y="179" fill="#fff" font-size="33" font-weight="700">Rider app</text>
+    <g fill="none" stroke="#78c9b4" stroke-width="1.5"><path d="M318 174h27v62h23m-50 89h27v-25h23"/><circle cx="371" cy="236" r="3"/><circle cx="371" cy="300" r="3"/></g>
+    <g fill="#eaf2f8" font-size="17" font-weight="600"><text x="387" y="242">Vehicle and rental details</text><text x="387" y="306">Payments and support</text></g>
+  </g>
+</svg>
